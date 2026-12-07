@@ -10,7 +10,7 @@ runs/
 14984667/
 catboost_info/
 .vscode/
-
+archivo_antiguo/resultados_05_primera_version
 # Pesos de modelos (YOLO y PyTorch)
 *.pt
 *.pth

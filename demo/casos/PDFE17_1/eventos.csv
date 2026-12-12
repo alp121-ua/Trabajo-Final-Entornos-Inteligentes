@@ -1,0 +1,7 @@
+session_id,subject_id,tipo,inicio,fin,duracion,resultado,retraso
+PDFE17_1,PDFE17,Alerta,50.037,52.038,2.0009999999999977,Falsa alarma,
+PDFE17_1,PDFE17,Alerta,58.043,74.054,16.011000000000003,Falsa alarma,
+PDFE17_1,PDFE17,Alerta,80.059,82.06,2.0010000000000048,Falsa alarma,
+PDFE17_1,PDFE17,Alerta,85.062,88.065,3.003,Falsa alarma,
+PDFE17_1,PDFE17,Alerta,101.074,107.079,6.0049999999999955,Falsa alarma,
+PDFE17_1,PDFE17,Alerta,112.082,117.086,5.004000000000005,Falsa alarma,

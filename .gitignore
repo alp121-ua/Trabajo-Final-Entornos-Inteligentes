@@ -4,14 +4,16 @@ __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 
-# Datos y salidas de depuración
+# Datos (dataset original y salidas intermedias; se regeneran con los cuadernos)
 data/
-runs/
 14984667/
+
+# Salidas de entrenamiento y editor
+runs/
 catboost_info/
 .vscode/
-archivo_antiguo/resultados_05_primera_version
-# Pesos de modelos (YOLO y PyTorch)
+
+# Pesos de modelos (YOLO descarga yolov8n-pose.pt la primera vez)
 *.pt
 *.pth
 *.onnx

@@ -1,15 +1,30 @@
-numpy
-pandas
-scipy
-matplotlib
-scikit-learn
-opencv-python
-tqdm
-ultralytics
-torch
-torchvision
-lightgbm
-xgboost
-catboost
-pyarrow
-ipykernel
+# Dependencias del proyecto (Notebooks 01 a 06).
+# Probado con Python 3.11 en Windows. Instalación: pip install -r requirements.txt
+# Los rangos (~=) permiten parches y versiones menores posteriores a las probadas.
+
+# Datos y cálculo
+numpy~=2.4
+pandas~=3.1
+scipy~=1.17
+pyarrow~=26.0          # guardar y leer las características en formato parquet
+scikit-learn~=1.9
+tqdm>=4.66
+
+# Vídeo, pose y figuras
+opencv-python~=5.1
+ultralytics~=8.4       # YOLOv8n-pose (Notebook 3)
+matplotlib~=3.11
+imageio~=2.38          # escritura de los vídeos de la demostración (Notebook 6)
+imageio-ffmpeg~=0.8    # códec H.264 para que se vean en el navegador
+
+# Modelos
+torch~=2.14.0            # modelos profundos del Notebook 5 y backend de ultralytics
+torchvision~=0.29.0   # debe ser la pareja de la versión de torch
+lightgbm~=4.7
+xgboost~=3.2
+catboost~=1.2
+
+# Cuadernos
+ipykernel~=7.4         # para ejecutar los .ipynb en VS Code
+ipywidgets~=8.1        # menú de sesiones del Notebook 6
+# Si prefieres Jupyter en el navegador: pip install jupyterlab

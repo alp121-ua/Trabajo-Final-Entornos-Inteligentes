@@ -1,10 +1,12 @@
 # Detección de episodios de bloqueo de la marcha (FoG) mediante vídeo
 
-Trabajo 15 de la asignatura Entornos Inteligentes (Universidad de Alicante).
+Trabajo 15 de la asignatura Entornos Inteligentes (Universidad de Alicante). Autores: Alejandro López Payá e Izan Cuesta Corbí.
 
 El objetivo es localizar en el tiempo los episodios de bloqueo de la marcha (*freezing of gait*, FoG) de pacientes con Parkinson a partir de vídeo, diferenciarlos de las paradas normales, estudiar cómo afectan las oclusiones, los cambios de perspectiva y la variabilidad entre personas, y discutir su uso en una "casa que cuida".
 
 > **Para ver los resultados sin instalar ni ejecutar nada:** abre `demo/index.html` en el navegador (ver la sección 9).
+>
+> **Para ejecutar los cuadernos 05 y 06 sin descargar el dataset:** el repositorio incluye en `data/` el subconjunto necesario, unos 100 MB (ver la sección 1).
 
 ---
 
@@ -24,7 +26,10 @@ pip install -r requirements.txt
 
 `requirements.txt` incluye todo lo que usan los seis cuadernos. Para PyTorch con GPU hay que instalar antes la versión de CUDA que corresponda desde la web de PyTorch; sin GPU funciona igual, más despacio. `ultralytics` descarga los pesos `yolov8n-pose.pt` la primera vez si no están en la carpeta.
 
-**2. Datos.** El dataset no está en el repositorio. Hay que descargarlo de figshare ([doi:10.6084/m9.figshare.14984667](https://doi.org/10.6084/m9.figshare.14984667), licencia CC0) y descomprimirlo en `data/`, de forma que existan:
+**2. Datos.** Hay dos formas de trabajar, según lo que se quiera ejecutar:
+
+- **Solo los cuadernos 05 y 06 (la más rápida).** No hay que descargar nada: el repositorio incluye en `data/` lo mínimo para ejecutarlos (unos 100 MB). Son los esqueletos (`pose/`), las etiquetas (`labels/`), las tablas de `inventario/`, las variables de las ventanas (`processed/features/`) y los resultados del 05 (`processed/resultados/`). No incluye vídeos, IMU ni imágenes de las personas.
+- **Todo el flujo desde cero (01 a 06).** Hay que descargar el dataset de figshare ([doi:10.6084/m9.figshare.14984667](https://doi.org/10.6084/m9.figshare.14984667), licencia CC0) y descomprimirlo en `data/`, de forma que existan:
 
 ```
 data/PDFEinfo.csv
@@ -32,12 +37,14 @@ data/IMU/       (SUBxx_n.txt)
 data/Videos/    (PDFExx_n.mp4, unos 4,8 GB)
 ```
 
+Los cuadernos 01 a 04 necesitan el dataset completo. Al ejecutarlos reescriben lo que ya hay en `data/`.
+
 **3. Cuadernos.** Se abren en VS Code (con las extensiones de Python y Jupyter, eligiendo el kernel `.venv`) o con `pip install jupyterlab` y `jupyter lab`. Hay que lanzarlos desde la carpeta raíz del proyecto, porque todas las rutas son relativas, y ejecutarlos en orden del 01 al 06 (ver la sección 3). El 06 carga funciones del 04, así que ambos deben estar en la misma carpeta.
 
 | Cuaderno | Tiempo aproximado |
 |---|---|
 | 01, 02 | pocos minutos cada uno |
-| 03 | es el más lento (procesa los 71 vídeos); conviene tener GPU. Se puede reanudar si se interrumpe |
+| 03 | es el más lento (procesa los 71 vídeos). Con GPU son unos 10 a 20 s por sesión (unos 64 fps), es decir, de 12 a 24 minutos en total; sin GPU tarda bastante más. Se puede reanudar si se interrumpe |
 | 04 | unos minutos (calcular las características de las 71 sesiones tarda menos de 1 minuto; la galería de revisión es lo más lento) |
 | 05 | de 30 a 60 minutos con la configuración completa; con `CFG["RAPIDO"] = True` baja a 10 o 15 |
 | 06 | de 1 a 2 minutos |
@@ -98,8 +105,6 @@ data/PDFEinfo.csv + data/IMU/ + data/Videos/                     (dataset origin
 | `05_evaluacion_modelos_fog` | Exploración y evaluación con validación cruzada por paciente: 17 modelos tabulares y 11 profundos, con varias formas de normalizar y de añadir contexto, en dos escenarios. Incluye FoG frente a parada normal, métricas por episodio, suavizado, variabilidad por paciente, oclusión (proxy) y variables más importantes. | `data/processed/resultados/` |
 | `06_demo_y_casa_que_cuida` | Convierte las probabilidades en episodios, ofrece `demo(sesion)` con un selector de sesión, mide la política de alertas y la variabilidad por paciente, genera los vídeos y el informe HTML, y discute el uso en una casa que cuida. | `demo/` |
 
-**Sobre el Notebook 4.** En el encuadre aparece un acompañante (el monitor), que suele estar más cerca de la cámara y quieto, y el paciente se ve recortado de cintura para abajo. Una regla basada en el tamaño de la caja elegía al monitor y casi todas las ventanas salían "quietas". Ahora los candidatos se numeran de izquierda a derecha y la propuesta combina tres criterios (correlación entre el giroscopio del IMU y la velocidad de tobillos de cada candidato, velocidad mediana y recorrido horizontal). Tras ejecutar la galería hay que revisar las imágenes `data/inventario/seleccion_paciente_p*.png` y rellenar `OVERRIDE` con las sesiones en las que la propuesta no coincide con el paciente (va descalzo y con el sensor negro en el tobillo). El diccionario que está en el cuaderno ya recoge las 7 correcciones hechas.
-
 ---
 
 ## 4. Estructura del repositorio
@@ -114,15 +119,17 @@ data/PDFEinfo.csv + data/IMU/ + data/Videos/                     (dataset origin
 ├── 06_demo_y_casa_que_cuida.ipynb
 ├── requirements.txt
 ├── README.md
+├── poster_fog_icc_alp_ei.pdf  póster A3 del trabajo
 ├── demo/                    resultados listos para ver (abrir demo/index.html)
-└── data/                    no incluido en el repositorio (ver sección 1)
-    ├── PDFEinfo.csv, IMU/, Videos/     dataset original
-    ├── inventario/                     tablas de inventario, selección del paciente y galerías
+└── data/                    subconjunto mínimo para ejecutar los cuadernos 05 y 06 (ver sección 1)
+    ├── inventario/                     tablas de inventario y selección del paciente (CSV)
     ├── labels/                         etiqueta 0/1 por fotograma (<sesión>.npy)
-    ├── pose/                           esqueletos (<sesión>.npz)
+    ├── pose/                           esqueletos (<sesión>.npz), solo coordenadas
     └── processed/
         ├── features/                   ventanas y secuencias para los modelos
-        └── resultados/                 salidas del Notebook 5
+        └── resultados/                 salidas del Notebook 5 (CSV y JSON)
+
+No se incluyen (están en `.gitignore`): `data/PDFEinfo.csv`, `data/IMU/` y `data/Videos/` (dataset original, descargable de figshare), las galerías de revisión con fotogramas (`data/inventario/*.png`) y las figuras de `data/processed/resultados/figs/`, que se regeneran al ejecutar los cuadernos.
 ```
 
 ---
@@ -131,7 +138,7 @@ data/PDFEinfo.csv + data/IMU/ + data/Videos/                     (dataset origin
 
 El dataset es *A Public Data Set of Videos, Inertial Measurement Unit, and Clinical Scales of Freezing of Gait in Individuals With Parkinson's Disease During a Turning-In-Place Task* (De Souza et al., 2022, [Frontiers in Neuroscience 16:832463](https://doi.org/10.3389/fnins.2022.832463)). Contiene 35 pacientes con Parkinson y FoG, hasta tres sesiones cada uno, con vídeo de las extremidades inferiores, un IMU en la tibia del lado más afectado (128 Hz) y los episodios de FoG anotados a partir del vídeo por dos especialistas.
 
-Tras el inventario del Notebook 1 quedan 71 sesiones utilizables, 42 de ellas con FoG y 173 episodios anotados. El vídeo y el IMU están sincronizados (desfase 0, comprobado en el Notebook 2). Una ventana se etiqueta como FoG si al menos la mitad de sus fotogramas lo son.
+Tras el inventario del Notebook 1 quedan 71 sesiones utilizables, 42 de ellas con FoG y 173 episodios anotados, repartidos entre 26 pacientes. De ellos, 24 tienen alguna ventana de FoG en las sesiones analizadas. El vídeo y el IMU están sincronizados (desfase 0, comprobado en el Notebook 2). Una ventana se etiqueta como FoG si al menos la mitad de sus fotogramas lo son.
 
 ---
 
@@ -170,7 +177,7 @@ Por paciente, el AUC mediano es 0,80 (mínimo 0,53, máximo 0,95) y en 5 de los 
 
 - **El IMU interviene en la selección del paciente.** Se usó para decidir quién es el paciente entre varias personas, y también para validar las etiquetas. En una casa real no habría IMU, así que habría que identificar al residente de otra forma (registro inicial, apariencia o zona habitual).
 - **Selección parcialmente manual.** Se corrigieron a mano 7 sesiones tras revisar las galerías (dos de ellas con dudas, `PDFE24_1` y `PDFE27_3`) y una sesión se excluyó por encuadre.
-- **Poca población.** Son 35 pacientes, de los cuales unos 24 tienen FoG, y el rendimiento por paciente varía mucho.
+- **Poca población.** Son 35 pacientes, de los cuales 26 tienen FoG anotado (24 con alguna ventana de FoG en las sesiones analizadas), y el rendimiento por paciente varía mucho.
 - **Una sola tarea y un solo encuadre.** Todas las grabaciones son del mismo giro en el sitio, con cámara frontal casi constante.
 - **Episodios cortos.** Los episodios de menos de 2 s se detectan peor y con más retraso.
 - **Falsas alarmas.** Incluso con una duración mínima quedan varias por hora de observación. El sistema sirve mejor como registro y apoyo que como alarma automática.
@@ -198,7 +205,7 @@ Esta carpeta existe para que se puedan revisar los resultados **sin instalar nad
 
 **Por qué se ha hecho así.**
 - Reproducir el trabajo desde cero exige descargar unos 4,8 GB de vídeo, extraer la pose (lo más lento) y entrenar modelos durante cerca de una hora. Eso no es razonable para quien solo quiere ver qué hace el sistema.
-- Los datos y los vídeos originales no se redistribuyen en el repositorio. La carpeta `demo/` solo contiene **esqueletos dibujados sobre fondo neutro** y gráficas, sin ningún píxel del vídeo original, así que no se ve a nadie.
+- Los vídeos originales no se redistribuyen en el repositorio. La carpeta `demo/` solo contiene **esqueletos dibujados sobre fondo neutro** y gráficas, sin ningún píxel del vídeo original, así que no se ve a nadie.
 - La página es un único HTML autocontenido (sin servidor, sin Jupyter y sin conexión a internet) y pesa unos 8 MB en total.
 - Todo sale de las mismas predicciones fuera de muestra que se usan en la sección 6, por lo que es coherente con los números de este README.
 
@@ -220,10 +227,12 @@ demo/
 
 **Los seis casos se eligieron por una regla, no a mano**, y por eso incluyen fallos: dos con buena detección (`PDFE33_1`, `PDFE02_1`), dos con mala detección (`PDFE05_1`, `PDFE30_1`) y dos sin FoG real (`PDFE17_1`, con 6 falsas alarmas, y `PDFE06_2`, sin errores).
 
-**Cómo se regenera.** Ejecutando el Notebook 6 (necesita `data/` y los resultados del 05). La función `demo("PDFE33_1")` muestra en el propio cuaderno el caso analizado, su línea temporal, la tabla de eventos y el vídeo del esqueleto.
+**Cómo se regenera.** Ejecutando el Notebook 6, que funciona con los datos incluidos en el repositorio (no hace falta el dataset) y tarda de 1 a 2 minutos. La función `demo("PDFE33_1")` muestra en el propio cuaderno el caso analizado, su línea temporal, la tabla de eventos y el vídeo del esqueleto.
 
 ---
 
 ## 10. Privacidad
 
-Los vídeos originales muestran las piernas de personas reales. Las galerías `data/inventario/seleccion_paciente_p*.png` y los fotogramas del Notebook 4 son solo para revisar la selección del paciente y no deben usarse en el póster ni en la memoria. Para ilustrar los resultados hay que usar únicamente el contenido de `demo/`.
+Los vídeos originales muestran a personas reales, pero el encuadre solo recoge de la cintura para abajo (no hay rostros) y el dataset se distribuye con licencia CC0. Aun así, el repositorio no redistribuye ningún vídeo ni las galerías de revisión (`data/inventario/seleccion_paciente_p*.png`, que están en `.gitignore`); de `data/` solo se incluyen coordenadas de esqueleto y tablas. La carpeta `demo/` contiene solo esqueletos dibujados sobre fondo neutro y gráficas.
+
+Sí aparecen unos pocos fotogramas de ejemplo, siempre de las piernas y sin rostros, en las salidas de los cuadernos 02 y 03 y en el póster. Si se reutilizan fuera de este trabajo, conviene sustituirlos por los esqueletos de `demo/`.

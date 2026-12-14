@@ -4,8 +4,26 @@ __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 
-# Datos (dataset original y salidas intermedias; se regeneran con los cuadernos)
-data/
+# Datos: se ignora todo salvo el subconjunto mínimo para ejecutar los cuadernos 05 y 06
+# sin descargar el dataset (esqueletos, etiquetas, tablas, variables y resultados, unos 100 MB).
+# Quedan fuera los vídeos y el IMU (descargables de figshare) y las galerías con fotogramas reales.
+data/*
+!data/pose/
+!data/labels/
+!data/inventario/
+data/inventario/*
+!data/inventario/*.csv
+!data/inventario/*.txt
+!data/processed/
+data/processed/*
+!data/processed/features/
+data/processed/features/*
+!data/processed/features/features_ventanas.csv
+!data/processed/features/secuencias_ventanas.npz
+!data/processed/resultados/
+data/processed/resultados/*
+!data/processed/resultados/*.csv
+!data/processed/resultados/*.json
 14984667/
 
 # Salidas de entrenamiento y editor

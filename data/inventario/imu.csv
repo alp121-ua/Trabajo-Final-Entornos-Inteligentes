@@ -1,0 +1,213 @@
+clave,nombre,ext,KB,filas,duracion_s_128Hz,cabecera,tiene_flag,seg_flag
+PDFE01_1,SUB01_1.csv,.csv,2601.0,,,,,
+PDFE01_1,SUB01_1.txt,.txt,1930.4,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,115.1
+PDFE01_2,SUB01_2.csv,.csv,2601.0,,,,,
+PDFE01_2,SUB01_2.txt,.txt,1939.1,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,115.96
+,SUB01_standing.csv,.csv,396.3,,,,,
+,SUB01_standing.txt,.txt,300.8,2412.0,18.8,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s],False,
+PDFE02_1,SUB02_1.csv,.csv,2601.0,,,,,
+PDFE02_1,SUB02_1.txt,.txt,1931.1,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,107.59
+,SUB02_standing.csv,.csv,425.0,,,,,
+,SUB02_standing.txt,.txt,322.1,2601.0,20.3,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s],False,
+PDFE03_1,SUB03_1.csv,.csv,2601.0,,,,,
+PDFE03_1,SUB03_1.txt,.txt,1933.7,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,1.27
+PDFE03_2,SUB03_2.csv,.csv,2601.0,,,,,
+PDFE03_2,SUB03_2.txt,.txt,1926.5,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,0.0
+PDFE03_3,SUB03_3.csv,.csv,2601.0,,,,,
+PDFE03_3,SUB03_3.txt,.txt,1932.6,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,1.44
+,SUB03_standing.csv,.csv,493.6,,,,,
+,SUB03_standing.txt,.txt,377.6,3046.0,23.8,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s],False,
+PDFE04_1,SUB04_1.csv,.csv,2601.0,,,,,
+PDFE04_1,SUB04_1.txt,.txt,1928.2,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,17.02
+,SUB04_standing.csv,.csv,547.3,,,,,
+,SUB04_standing.txt,.txt,421.6,3398.0,26.5,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s],False,
+PDFE05_1,SUB05_1.csv,.csv,2601.0,,,,,
+PDFE05_1,SUB05_1.txt,.txt,1924.7,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,11.87
+PDFE05_2,SUB05_2.csv,.csv,2601.0,,,,,
+PDFE05_2,SUB05_2.txt,.txt,1923.5,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,11.52
+,SUB05_standing.csv,.csv,392.7,,,,,
+,SUB05_standing.txt,.txt,298.3,2392.0,18.7,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s],False,
+PDFE06_1,SUB06_1.csv,.csv,2601.0,,,,,
+PDFE06_1,SUB06_1.txt,.txt,1914.7,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,2.27
+PDFE06_2,SUB06_2.csv,.csv,2601.0,,,,,
+PDFE06_2,SUB06_2.txt,.txt,1914.5,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,0.0
+,SUB06_standing.csv,.csv,251.4,,,,,
+,SUB06_standing.txt,.txt,178.3,1470.0,11.5,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s],False,
+PDFE07_1,SUB07_1.csv,.csv,2601.0,,,,,
+PDFE07_1,SUB07_1.txt,.txt,1958.5,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,120.0
+PDFE07_2,SUB07_2.csv,.csv,2601.0,,,,,
+PDFE07_2,SUB07_2.txt,.txt,1957.5,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,115.39
+PDFE07_3,SUB07_3.csv,.csv,2601.0,,,,,
+PDFE07_3,SUB07_3.txt,.txt,1956.8,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,120.0
+,SUB07_standing.csv,.csv,326.1,,,,,
+,SUB07_standing.txt,.txt,243.8,1957.0,15.3,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s],False,
+PDFE08_1,SUB08_1.csv,.csv,2601.0,,,,,
+PDFE08_1,SUB08_1.txt,.txt,1931.6,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,81.83
+,SUB08_standing.csv,.csv,348.7,,,,,
+,SUB08_standing.txt,.txt,259.2,2103.0,16.4,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s],False,
+PDFE09_1,SUB09_1.csv,.csv,2601.0,,,,,
+PDFE09_1,SUB09_1.txt,.txt,1927.2,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,0.0
+PDFE09_2,SUB09_2.csv,.csv,2601.0,,,,,
+PDFE09_2,SUB09_2.txt,.txt,1935.5,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,20.85
+,SUB09_standing.csv,.csv,228.9,,,,,
+,SUB09_standing.txt,.txt,162.6,1323.0,10.3,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s],False,
+PDFE10_1,SUB10_1.csv,.csv,2601.0,,,,,
+PDFE10_1,SUB10_1.txt,.txt,1923.4,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,0.0
+PDFE10_2,SUB10_2.csv,.csv,2601.0,,,,,
+PDFE10_2,SUB10_2.txt,.txt,1918.4,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,0.0
+,SUB10_standing.csv,.csv,271.4,,,,,
+,SUB10_standing.txt,.txt,195.1,1598.0,12.5,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s],False,
+PDFE11_1,SUB11_1.csv,.csv,2601.0,,,,,
+PDFE11_1,SUB11_1.txt,.txt,1924.4,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,0.0
+PDFE11_2,SUB11_2.csv,.csv,2601.0,,,,,
+PDFE11_2,SUB11_2.txt,.txt,1926.8,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,30.57
+,SUB11_standing.csv,.csv,167.9,,,,,
+,SUB11_standing.txt,.txt,112.9,927.0,7.2,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s],False,
+PDFE12_1,SUB12_1.csv,.csv,2601.0,,,,,
+PDFE12_1,SUB12_1.txt,.txt,1929.7,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,0.0
+,SUB12_standing.csv,.csv,390.1,,,,,
+,SUB12_standing.txt,.txt,294.0,2374.0,18.5,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s],False,
+PDFE13_1,SUB13_1.csv,.csv,2601.0,,,,,
+PDFE13_1,SUB13_1.txt,.txt,1946.6,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,0.0
+,SUB13_standing.csv,.csv,359.9,,,,,
+,SUB13_standing.txt,.txt,265.3,2176.0,17.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s],False,
+PDFE14_1,SUB14_1.csv,.csv,2601.0,,,,,
+PDFE14_1,SUB14_1.txt,.txt,1936.9,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,34.21
+PDFE14_2,SUB14_2.csv,.csv,2601.0,,,,,
+PDFE14_2,SUB14_2.txt,.txt,1932.9,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,20.22
+PDFE14_3,SUB14_3.csv,.csv,2601.0,,,,,
+PDFE14_3,SUB14_3.txt,.txt,1935.3,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,29.59
+,SUB14_standing.csv,.csv,313.3,,,,,
+,SUB14_standing.txt,.txt,232.8,1874.0,14.6,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s],False,
+PDFE15_1,SUB15_1.csv,.csv,2601.0,,,,,
+PDFE15_1,SUB15_1.txt,.txt,1940.6,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,3.98
+,SUB15_standing.csv,.csv,578.0,,,,,
+,SUB15_standing.txt,.txt,452.4,3600.0,28.1,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s],False,
+PDFE16_1,SUB16_1.csv,.csv,2601.0,,,,,
+PDFE16_1,SUB16_1.txt,.txt,1942.5,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,32.04
+PDFE16_2,SUB16_2.csv,.csv,2601.0,,,,,
+PDFE16_2,SUB16_2.txt,.txt,1931.3,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,7.05
+,SUB16_standing.csv,.csv,422.9,,,,,
+,SUB16_standing.txt,.txt,322.2,2588.0,20.2,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s],False,
+PDFE17_1,SUB17_1.csv,.csv,2601.0,,,,,
+PDFE17_1,SUB17_1.txt,.txt,1920.1,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,0.0
+,SUB17_standing.csv,.csv,493.6,,,,,
+,SUB17_standing.txt,.txt,373.0,3048.0,23.8,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s],False,
+PDFE18_1,SUB18_1.csv,.csv,2601.0,,,,,
+PDFE18_1,SUB18_1.txt,.txt,1940.7,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,5.85
+PDFE18_2,SUB18_2.csv,.csv,2601.0,,,,,
+PDFE18_2,SUB18_2.txt,.txt,1936.0,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,0.0
+PDFE18_3,SUB18_3.csv,.csv,2601.0,,,,,
+PDFE18_3,SUB18_3.txt,.txt,1938.6,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,1.18
+,SUB18_standing.csv,.csv,296.4,,,,,
+,SUB18_standing.txt,.txt,218.7,1763.0,13.8,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s],False,
+PDFE19_1,SUB19_1.csv,.csv,2601.0,,,,,
+PDFE19_1,SUB19_1.txt,.txt,1953.9,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,120.0
+PDFE19_2,SUB19_2.csv,.csv,2601.0,,,,,
+PDFE19_2,SUB19_2.txt,.txt,1935.4,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,116.3
+,SUB19_standing.csv,.csv,274.4,,,,,
+,SUB19_standing.txt,.txt,201.4,1618.0,12.6,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s],False,
+PDFE20_1,SUB20_1.csv,.csv,2601.0,,,,,
+PDFE20_1,SUB20_1.txt,.txt,1932.4,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,0.0
+PDFE20_2,SUB20_2.csv,.csv,2601.0,,,,,
+PDFE20_2,SUB20_2.txt,.txt,1931.7,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,2.33
+PDFE20_3,SUB20_3.csv,.csv,2601.0,,,,,
+PDFE20_3,SUB20_3.txt,.txt,1930.2,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,5.61
+,SUB20_standing.csv,.csv,615.9,,,,,
+,SUB20_standing.txt,.txt,481.8,3845.0,30.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s],False,
+PDFE21_1,SUB21_1.csv,.csv,2601.0,,,,,
+PDFE21_1,SUB21_1.txt,.txt,1945.0,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,0.0
+PDFE21_2,SUB21_2.csv,.csv,2601.0,,,,,
+PDFE21_2,SUB21_2.txt,.txt,1939.2,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,0.0
+PDFE21_3,SUB21_3.csv,.csv,2601.0,,,,,
+PDFE21_3,SUB21_3.txt,.txt,1913.6,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,12.35
+,SUB21_standing.csv,.csv,329.7,,,,,
+,SUB21_standing.txt,.txt,246.2,1979.0,15.5,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s],False,
+PDFE22_1,SUB22_1.csv,.csv,2601.0,,,,,
+PDFE22_1,SUB22_1.txt,.txt,1939.0,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,0.0
+,SUB22_standing.csv,.csv,208.9,,,,,
+,SUB22_standing.txt,.txt,148.1,1194.0,9.3,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s],False,
+PDFE23_1,SUB23_1.csv,.csv,2601.0,,,,,
+PDFE23_1,SUB23_1.txt,.txt,1936.3,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,11.28
+PDFE23_2,SUB23_2.csv,.csv,2601.0,,,,,
+PDFE23_2,SUB23_2.txt,.txt,1922.5,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,0.0
+,SUB23_standing.csv,.csv,389.6,,,,,
+,SUB23_standing.txt,.txt,295.1,2371.0,18.5,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s],False,
+PDFE24_1,SUB24_1.csv,.csv,2601.0,,,,,
+PDFE24_1,SUB24_1.txt,.txt,1930.3,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,26.09
+,SUB24_standing.csv,.csv,105.0,,,,,
+,SUB24_standing.txt,.txt,63.1,516.0,4.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s],False,
+PDFE25_1,SUB25_1.csv,.csv,2601.0,,,,,
+PDFE25_1,SUB25_1.txt,.txt,1930.7,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,0.0
+PDFE25_2,SUB25_2.csv,.csv,2601.0,,,,,
+PDFE25_2,SUB25_2.txt,.txt,1930.6,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,0.0
+PDFE25_3,SUB25_3.csv,.csv,2601.0,,,,,
+PDFE25_3,SUB25_3.txt,.txt,1929.5,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,0.0
+,SUB25_standing.csv,.csv,289.3,,,,,
+,SUB25_standing.txt,.txt,208.9,1716.0,13.4,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s],False,
+PDFE26_1,SUB26_1.csv,.csv,2601.0,,,,,
+PDFE26_1,SUB26_1.txt,.txt,1926.5,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,0.0
+PDFE26_2,SUB26_2.csv,.csv,2601.0,,,,,
+PDFE26_2,SUB26_2.txt,.txt,1932.9,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,0.0
+PDFE26_3,SUB26_3.csv,.csv,2601.0,,,,,
+PDFE26_3,SUB26_3.txt,.txt,1932.2,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,0.0
+,SUB26_standing.csv,.csv,192.5,,,,,
+,SUB26_standing.txt,.txt,135.3,1089.0,8.5,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s],False,
+PDFE27_1,SUB27_1.csv,.csv,2601.0,,,,,
+PDFE27_1,SUB27_1.txt,.txt,1933.9,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,93.82
+PDFE27_2,SUB27_2.csv,.csv,2601.0,,,,,
+PDFE27_2,SUB27_2.txt,.txt,1938.5,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,28.29
+PDFE27_3,SUB27_3.csv,.csv,2601.0,,,,,
+PDFE27_3,SUB27_3.txt,.txt,1930.5,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,3.52
+,SUB27_standing.csv,.csv,215.6,,,,,
+,SUB27_standing.txt,.txt,154.1,1235.0,9.6,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s],False,
+PDFE28_1,SUB28_1.csv,.csv,2601.0,,,,,
+PDFE28_1,SUB28_1.txt,.txt,1946.3,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,0.0
+PDFE28_2,SUB28_2.csv,.csv,2601.0,,,,,
+PDFE28_2,SUB28_2.txt,.txt,1931.3,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,0.0
+PDFE28_3,SUB28_3.csv,.csv,2601.0,,,,,
+PDFE28_3,SUB28_3.txt,.txt,1934.4,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,0.0
+,SUB28_standing.csv,.csv,350.7,,,,,
+,SUB28_standing.txt,.txt,263.9,2117.0,16.5,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s],False,
+PDFE29_1,SUB29_1.csv,.csv,2601.0,,,,,
+PDFE29_1,SUB29_1.txt,.txt,1939.2,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,47.2
+,SUB29_standing.csv,.csv,287.7,,,,,
+,SUB29_standing.txt,.txt,211.5,1705.0,13.3,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s],False,
+PDFE30_1,SUB30_1.csv,.csv,2601.0,,,,,
+PDFE30_1,SUB30_1.txt,.txt,1942.3,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,49.09
+PDFE30_2,SUB30_2.csv,.csv,2601.0,,,,,
+PDFE30_2,SUB30_2.txt,.txt,1928.0,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,2.34
+,SUB30_standing.csv,.csv,214.5,,,,,
+,SUB30_standing.txt,.txt,152.3,1228.0,9.6,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s],False,
+PDFE31_1,SUB31_1.csv,.csv,2601.0,,,,,
+PDFE31_1,SUB31_1.txt,.txt,1943.3,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,2.72
+PDFE31_2,SUB31_2.csv,.csv,2601.0,,,,,
+PDFE31_2,SUB31_2.txt,.txt,1929.2,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,9.27
+PDFE31_3,SUB31_3.csv,.csv,2601.0,,,,,
+PDFE31_3,SUB31_3.txt,.txt,1925.6,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,5.65
+,SUB31_standing.csv,.csv,306.7,,,,,
+,SUB31_standing.txt,.txt,227.4,1831.0,14.3,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s],False,
+PDFE32_1,SUB32_1.csv,.csv,2601.0,,,,,
+PDFE32_1,SUB32_1.txt,.txt,1925.2,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,1.8
+PDFE32_2,SUB32_2.csv,.csv,2601.0,,,,,
+PDFE32_2,SUB32_2.txt,.txt,1931.4,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,0.0
+PDFE32_3,SUB32_3.csv,.csv,2601.0,,,,,
+PDFE32_3,SUB32_3.txt,.txt,1927.1,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,0.0
+,SUB32_standing.csv,.csv,252.9,,,,,
+,SUB32_standing.txt,.txt,181.3,1480.0,11.6,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s],False,
+PDFE33_1,SUB33_1.csv,.csv,2601.0,,,,,
+PDFE33_1,SUB33_1.txt,.txt,1918.2,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,42.35
+,SUB33_standing.csv,.csv,271.4,,,,,
+,SUB33_standing.txt,.txt,193.5,1600.0,12.5,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s],False,
+PDFE34_1,SUB34_1.csv,.csv,2601.0,,,,,
+PDFE34_1,SUB34_1.txt,.txt,1943.1,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,25.2
+,SUB34_standing.csv,.csv,231.4,,,,,
+,SUB34_standing.txt,.txt,165.7,1342.0,10.5,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s],False,
+PDFE35_1,SUB35_1.csv,.csv,2601.0,,,,,
+PDFE35_1,SUB35_1.txt,.txt,1940.1,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,0.0
+PDFE35_2,SUB35_2.csv,.csv,2601.0,,,,,
+PDFE35_2,SUB35_2.txt,.txt,1936.2,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,0.0
+PDFE35_3,SUB35_3.csv,.csv,2601.0,,,,,
+PDFE35_3,SUB35_3.txt,.txt,1933.1,15360.0,120.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s] | Freezing event [flag],True,0.0
+,SUB35_standing.csv,.csv,261.6,,,,,
+,SUB35_standing.txt,.txt,190.8,1540.0,12.0,Frame # | Time [s] | ACC ML [g] | ACC AP [g] | ACC SI [g] | GYR ML [deg/s] | GYR AP [deg/s] | GYR SI [deg/s],False,

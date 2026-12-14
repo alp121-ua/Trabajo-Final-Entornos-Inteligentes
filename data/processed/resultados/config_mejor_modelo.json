@@ -1,0 +1,57 @@
+{
+  "sesiones_fog_continuo": [
+    "PDFE01_1",
+    "PDFE01_2",
+    "PDFE07_1",
+    "PDFE07_2",
+    "PDFE07_3",
+    "PDFE19_1",
+    "PDFE19_2"
+  ],
+  "suavizado_ventanas": 3,
+  "umbral_parada": 0.8,
+  "mejor_por_escenario": {
+    "todas": {
+      "conjunto": "contexto",
+      "modelo": "XGBoost",
+      "metricas": {
+        "AUC": 0.9444598546637631,
+        "AP": 0.8449411199954416,
+        "F1": 0.7868852459016393,
+        "Precision": 0.750920245398773,
+        "Recall": 0.8264686022957461,
+        "AUC_intra_sesion": 0.8566748566748568,
+        "AUC_por_paciente": 0.829471984038855,
+        "AUC_quietas": 0.8973452511126938,
+        "recall_FoG_quieto": 0.9052208835341365,
+        "FPR_parada_normal": 0.2581182348043297,
+        "recall_eventos": 0.47093023255813954,
+        "precision_eventos": 0.5833333333333333,
+        "falsas_alarmas_por_hora": 23.039421986981154,
+        "latencia_mediana_s": 1.0970000000000084,
+        "recall <2 s": 0.21739130434782608
+      }
+    },
+    "episodicas": {
+      "conjunto": "base",
+      "modelo": "XGBoost",
+      "metricas": {
+        "AUC": 0.8617510222018419,
+        "AP": 0.46494405218873164,
+        "F1": 0.4508670520231214,
+        "Precision": 0.4375876577840112,
+        "Recall": 0.46497764530551416,
+        "AUC_intra_sesion": 0.7564814814814814,
+        "AUC_por_paciente": 0.7986842105263158,
+        "AUC_quietas": 0.7680743635033631,
+        "recall_FoG_quieto": 0.6157112526539278,
+        "FPR_parada_normal": 0.24705882352941178,
+        "recall_eventos": 0.4591194968553459,
+        "precision_eventos": 0.5968992248062015,
+        "falsas_alarmas_por_hora": 26.822992749624664,
+        "latencia_mediana_s": 0.9739999999999966,
+        "recall <2 s": 0.34782608695652173
+      }
+    }
+  }
+}

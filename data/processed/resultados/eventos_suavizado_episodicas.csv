@@ -1,0 +1,5 @@
+suavizado,episodios_reales,recall_eventos,precision_eventos,falsas_alarmas_por_hora,latencia_mediana_s,recall <2 s,recall 2-5 s,recall >5 s
+1,159,0.635,0.395,90.786,1.404,0.457,0.671,0.784
+3,159,0.459,0.597,26.823,0.974,0.348,0.447,0.622
+5,159,0.314,0.608,14.959,0.99,0.174,0.303,0.514
+7,159,0.252,0.636,10.317,0.868,0.087,0.224,0.514
